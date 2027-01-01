@@ -15,8 +15,8 @@ Counts below are for the claims listed in this inventory after this pass. Repeat
 
 | Status | Count |
 | --- | ---: |
-| confirmed | 58 |
-| needs sourcing | 1 |
+| confirmed | 59 |
+| needs sourcing | 0 |
 | unverifiable | 2 |
 | wrong or misleading (corrected or cut) | 18 |
 
@@ -67,7 +67,7 @@ Still open, left as written on the site: 6 needs sourcing and 3 unverifiable. Op
 | Hungary 1956 about 2,500 killed | Timeline | confirmed | Hungarian Central Statistical Office: 2,502 registered deaths, about 2,700 in all. UN Special Committee, A/3592 (1957), para. 215, cites the contemporary official estimate of 2,500–3,000. | Timeline now gives 2,502 registered and about 2,700. |
 | Afghanistan about 1–2 million; 15,000 Soviet troops | Timeline | confirmed after correction | Owner decision: use Sliwinski’s 1 to 1.5 million by the end of 1987. Sliwinski, 1989 abstract. Soviet deaths: Gromov, UPI, 15 February 1989, about 15,000. | Timeline now uses those figures and citations. |
 | Nazi deaths 17–25 million | Human cost | wrong or misleading, corrected | Owner decision: replace the band with USHMM figures by victim group. USHMM, “How Many People did the Nazis Murder?”, Tables 1 and 3. | Band replaced with the museum’s group figures and a link to that page. |
-| World War II deaths about 70–85 million | Human cost | needs sourcing | Owner decision: keep the range only if a named demographic source publishes it. Checked: USHMM “World War II: In Depth,” about 55 million; Weinberg, Harmon Lecture 1995, “over sixty million,” and his 2005 conclusion, “probably reached 60 million”; Ponting, <em>Armageddon</em> preface, “probably 85 million”; Rummel, 40 to 60 million in <em>Death by Government</em>. Wikipedia’s “List of wars by death toll” prints 70–85 million and cites Ponting, <em>The Twentieth Century</em> (1999), p. 281, but that page was not opened, and Wikipedia is not itself the demographic source. No named demographic source that publishes the 70–85 million range was verified. | Left unchanged, as the owner instructed. |
+| World War II deaths | Human cost | confirmed after correction | Owner decision, 1 January 2027: replace “70–85 million” with “about 55 million,” cited to the U.S. Holocaust Memorial Museum. “World War II: In Depth”: “World War II resulted in an estimated 55 million deaths worldwide.” https://encyclopedia.ushmm.org/content/en/article/world-war-ii-in-depth | The 70–85 million line was replaced. |
 
 ## Quotations
 
@@ -124,7 +124,7 @@ Recorded 1 January 2027, after the first report on this branch.
 2. Cambodia: 21 percent, cited to Heuveline 2015.
 3. Afghanistan: Sliwinski’s 1 to 1.5 million by the end of 1987, and about 15,000 Soviet deaths.
 4. Nazi deaths: USHMM figures by victim group.
-5. World War II 70–85 million: left unchanged. No named demographic source that publishes that range was verified.
+5. World War II: the owner later decided to replace “70–85 million” with “about 55 million,” cited to the U.S. Holocaust Memorial Museum. That change is now on the site.
 6. Solzhenitsyn: replaced with the Preface passage, Volume I, pp. ix–x.
 7. North Korea: replaced with Kim Song-ju, para. 704, and Kim Young-soon, para. 770.
 8. CodePink: restored as Form 990 revenue, fiscal year ending 31 March 2025, Part I, line 12, $1,789,935. The old “about $1.4 million” was not the filed figure.
@@ -132,7 +132,7 @@ Recorded 1 January 2027, after the first report on this branch.
 
 ## Still unsourced
 
-- Human cost, World War II “~70–85 million.” Left unchanged because no named demographic source that publishes that range was verified.
+- None of the nine claims left for the owner remain open. The World War II line now uses the museum’s “about 55 million.”
 
 ## What this pass did not change
 
