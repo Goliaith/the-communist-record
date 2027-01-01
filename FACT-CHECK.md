@@ -15,10 +15,10 @@ Counts below are for the claims listed in this inventory after this pass. Repeat
 
 | Status | Count |
 | --- | ---: |
-| confirmed | 52 |
-| needs sourcing | 6 |
-| unverifiable | 3 |
-| wrong or misleading (corrected or cut) | 15 |
+| confirmed | 58 |
+| needs sourcing | 1 |
+| unverifiable | 2 |
+| wrong or misleading (corrected or cut) | 18 |
 
 ## Owner decisions
 
@@ -57,17 +57,17 @@ Still open, left as written on the site: 6 needs sourcing and 3 unverifiable. Op
 | Holodomor 3.9 million; Conquest about 5 million | Home, Promise, Human cost, Timeline, Sources, share card | confirmed | Rudnytskyi et al., *Canadian Studies in Population* (2015); Conquest (1986). | Unchanged. |
 | Gulag: about 18 million passed through, 1929–1953 | Promise, Human cost, Sources | confirmed | Applebaum, *Gulag* (2003). | Unchanged. |
 | Great Purge executions about 700,000 to 1 million, 1937–38 | Promise, Human cost, Regimes | confirmed as a range spanning two published figures | Getty, Rittersporn, and Zemskov, *American Historical Review* 98, no. 4 (1993), Table 1: 681,692 documentable executions. Conquest, *The Great Terror: A Reassessment* (1990): about 1 million. | Citation on Promise now names those two sources. |
-| Timeline upper bound 1.2 million executions | Timeline | needs sourcing | The 1.2 million figure was not found in Getty Table 1 or in Conquest’s 1 million. | Left as written. |
+| Timeline upper bound 1.2 million executions | Timeline | wrong or misleading, corrected | Owner decision: show both published figures. Getty, Rittersporn, and Zemskov, Table 1: 681,692. Conquest: about 1 million. | Timeline, Regimes, and Human Cost now show both figures, each cited. |
 | Cambodia 1.5–2 million | Promise, Human cost, Sources | confirmed as the older demographic range | Heuveline, *Population Studies* 69, no. 2 (2015): median 1.9 million; 1.5–2.25 million contains about 69% of simulations. Courtois gives 2 million. | Sources entry now cites Heuveline 2015. The page band was left. |
-| Cambodia “about a quarter of the population” | Human cost | needs sourcing | Heuveline 2015 puts the median at 21% of the population at risk. Older summaries, including Heuveline 1998, say nearly a quarter of the 1975 population. | Left as written. |
+| Cambodia “about a quarter of the population” | Human cost, Promise, Regimes, Timeline | confirmed after correction | Owner decision: use Heuveline’s 21%. Heuveline, <em>Population Studies</em> 69, no. 2 (2015), abstract: median 1.9 million excess deaths, 21 percent of the population at risk. | “About a quarter” and “25%” replaced with 21%, cited to Heuveline 2015. |
 | North Korea famine 240,000 to 3.5 million | Promise, Regimes, Sources | confirmed as a published range | UN Commission of Inquiry (2014). | Unchanged. |
 | 1921–22 famine “into the millions” | Timeline | confirmed as a published range | Wheatcroft summaries put the toll near 3 million; Biraben, cited by Wheatcroft, estimated almost 5 million for late 1921 and the first half of 1922. Yale working paper, Naumenko, Charnysh, and Markevich (2025), notes the 3 to 5 million range. | Timeline now names Biraben and the 3-to-5-million range. |
 | Soviet World War II deaths about 27 million | Timeline | confirmed | Official demographic estimate 26.6 million, announced as “almost 27 million.” Russian Ministry of Defence note on the 1990 announcement; Krivosheev cites 26.6 million. | Timeline now gives 26.6 million and the “almost 27 million” wording. |
 | Korean War about 3 million, mostly civilians | Timeline | confirmed | Bruce Cumings, *The Korean War: A History*: “Perhaps as many as 3 million Koreans died, at least half of them civilians.” | Timeline now uses Cumings’s wording. |
 | Hungary 1956 about 2,500 killed | Timeline | confirmed | Hungarian Central Statistical Office: 2,502 registered deaths, about 2,700 in all. UN Special Committee, A/3592 (1957), para. 215, cites the contemporary official estimate of 2,500–3,000. | Timeline now gives 2,502 registered and about 2,700. |
-| Afghanistan about 1–2 million; 15,000 Soviet troops | Timeline | needs sourcing for the Afghan band; Soviet figure confirmed as about 15,000 | Sliwinski (1989) estimated 1 to 1.5 million Afghan war deaths by the end of 1987. Later Russian counts put Soviet deaths near 15,000 (Gromov, 1989: about 15,000; later official total 15,031). The 2 million upper bound was not pinned to one table. | Left as written. |
-| Nazi deaths 17–25 million | Human cost | needs sourcing | USHMM documents 6 million Jewish victims and millions of non-Jewish victims in separate tables. It does not publish a 17–25 million band. Statista summarizes a USHMM total of about 17 million murdered. The site’s upper bound of 25 million was not found in that museum article. | Left as written. |
-| World War II deaths about 70–85 million | Human cost | needs sourcing | USHMM’s “World War II: In Depth” gives an estimated 55 million deaths. The 70–85 million band appears in secondary summaries, including Statista, without a named demographic table opened in this pass. | Left as written. |
+| Afghanistan about 1–2 million; 15,000 Soviet troops | Timeline | confirmed after correction | Owner decision: use Sliwinski’s 1 to 1.5 million by the end of 1987. Sliwinski, 1989 abstract. Soviet deaths: Gromov, UPI, 15 February 1989, about 15,000. | Timeline now uses those figures and citations. |
+| Nazi deaths 17–25 million | Human cost | wrong or misleading, corrected | Owner decision: replace the band with USHMM figures by victim group. USHMM, “How Many People did the Nazis Murder?”, Tables 1 and 3. | Band replaced with the museum’s group figures and a link to that page. |
+| World War II deaths about 70–85 million | Human cost | needs sourcing | Owner decision: keep the range only if a named demographic source publishes it. Checked: USHMM “World War II: In Depth,” about 55 million; Weinberg, Harmon Lecture 1995, “over sixty million,” and his 2005 conclusion, “probably reached 60 million”; Ponting, <em>Armageddon</em> preface, “probably 85 million”; Rummel, 40 to 60 million in <em>Death by Government</em>. Wikipedia’s “List of wars by death toll” prints 70–85 million and cites Ponting, <em>The Twentieth Century</em> (1999), p. 281, but that page was not opened, and Wikipedia is not itself the demographic source. No named demographic source that publishes the 70–85 million range was verified. | Left unchanged, as the owner instructed. |
 
 ## Quotations
 
@@ -78,9 +78,9 @@ Still open, left as written on the site: 6 needs sourcing and 3 unverifiable. Op
 | Rasmussen, “Denmark is a market economy” | Questions, Sources | confirmed | Lars Løkke Rasmussen, Harvard Kennedy School, 30 October 2015. *The Local*, 1 November 2015, quotes the full sentence. Harvard IOP video. | Citation moved from the Heritage summary to the speech report. |
 | Solzhenitsyn, second government | Human cost | confirmed after correction | The sentence is from *The First Circle* (1968), chapter 57, not *The Gulag Archipelago*. Verified translation: “For a country to have a great writer is like having a second government. That is why no regime has ever loved great writers, only minor ones.” | Attribution and wording corrected to that translation. |
 | Solzhenitsyn, “pillar of the State” | Why it fails | confirmed | Quoted in *The Observer*, 29 December 1974: “In our country the lie has become not just a moral category but a pillar of the State.” | Wording aligned to that quotation, and the newspaper named. |
-| Solzhenitsyn, “The camps were a whole separate world…” | Human cost | unverifiable as a verbatim quotation | Searched *The Gulag Archipelago* volumes. The nearest passage is about the thieves’ world in Part III, chapter 16, and it is not this sentence. | Left as written. |
+| Solzhenitsyn camp sentence | Human cost | confirmed after replacement | Owner decision: replace the unverified line with a verified passage. Whitney translation, Harper &amp; Row, Volume I (Parts I–II), Preface, pp. ix–x: the Gulag “fused into a continent—an almost invisible, almost imperceptible country inhabited by the zek people.” | Unverified sentence replaced with that passage and citation. |
 | “To keep you is no benefit. To destroy you is no loss.” | Human cost, Regimes | confirmed as a reported slogan, with translation variants | Documentation Center of Cambodia: “Keeping you is no gain, losing you is no loss.” Locard, *Pol Pot’s Little Red Book* (2004), p. 210: “No gain in keeping, no loss in weeding out.” | Site wording kept. The two published translations are now named beside it. |
-| North Korean defector sentence | Human cost | unverifiable as one person’s words | UN Commission of Inquiry detailed findings, A/HRC/25/CRP.1: Kim Song-ju testified that guards said prisoners were “just like animals.” Kim Young-soon testified that families cooked snakes and mice. The site sentence joins those themes and was not found as one quotation. | Left as written. |
+| North Korean defector sentence | Human cost | confirmed after replacement | Owner decision: use separate named quotes from A/HRC/25/CRP.1. Kim Song-ju, para. 704. Kim Young-soon, para. 770. | Composite sentence replaced with those two quotations, each cited to its paragraph. |
 | Mises pricing sentence | Why it fails | confirmed | Mises, “Economic Calculation in the Socialist Commonwealth” (1920), section 3, Adler translation. | Attribution now names the essay and section. |
 | Hayek planning sentence | Why it fails | confirmed | Hayek, *The Road to Serfdom* (1944), chapter 6. | Attribution now names the book and chapter. |
 | Melgunov torture accounts | Atrocities, Sources | confirmed as Melgunov’s compilation | Hogarth translation (1925), Project Gutenberg: Simferopol powdered-glass enemas; Ekaterinodar neck-beating; iron rods and metal-tipped rubber flails at Tsaritsin. One English rendering matches the site’s “two men” and “third” wording; Hogarth’s wording differs on the number of men. | Sources entry now names the Gutenberg text. Page wording left. |
@@ -111,24 +111,28 @@ Still open, left as written on the site: 6 needs sourcing and 3 unverifiable. Op
 | “Protecting white supremacy…” attributed to Bush | Current groups | wrong or misleading, corrected | Fox News, 9 July 2021, and other reports attribute the 17 March 2021 post to Jamaal Bowman. | Sentence moved to the Bowman card. |
 | Bowman “marching orders” | Current groups | confirmed as a reported quotation | Washington Free Beacon, 1 February 2024. | Unchanged. |
 | CPUSA dues and “no grants” statement | Funding | confirmed as the party’s own statement | https://www.cpusa.org/donate/ and https://www.cpusa.org/paydues/: dues start at $10 a month; low-income $2; “We receive no grants or corporate sponsorship.” | Links added. |
-| CodePink about $1.4 million | Funding | needs sourcing | Not matched to a named filing. | Already removed from the page. |
-| CPUSA about 11,000 members; PSL Instagram 277,000 followers | Funding | unverifiable | No current filing or dated count was confirmed. | Already removed from the page. |
+| CodePink revenue | Funding | confirmed after correction | Owner decision: restore only with a Form 990 year and line. CodePink Women for Peace, EIN 26-2823386, Form 990 for the fiscal year ending 31 March 2025, Part I, line 12, total revenue $1,789,935. The earlier “about $1.4 million” was not the filed figure. | Restored as the filed revenue, with year and line. |
+| CPUSA about 11,000 members; PSL Instagram 277,000 followers | Funding | unverifiable | Owner decision: restore only with a dated source. Joe Sims, CPUSA, 9 February 2026: the party had recruited 20,000 members since Trump’s first election, and 9,000 of that number were no longer subscribed to its lists. He did not state 11,000. Instagram’s @pslnational page redirected to a login wall on 1 January 2027, so no follower count was retrieved. | Both counts left off the page. |
 | Brandenburg Gate photograph, Raphaël Thiémard, CC BY-SA 2.0 | Home, Sources | confirmed | Wikimedia file page: author Raphaël Thiémard, November 1989, CC BY-SA 2.0. | Unchanged. |
 | Sue Ream photograph, CC BY 3.0 | Home, Sources | confirmed | Wikimedia file page: Sue Ream, 9 November 1989, CC BY 3.0. | Unchanged. |
 
-## Still unsourced, for the owner
+## Owner decisions on the nine open claims
 
-These claims were left as written.
+Recorded 1 January 2027, after the first report on this branch.
 
-1. Timeline, Great Purge “700,000–1.2 million executions.” Tried Getty, Rittersporn, and Zemskov Table 1 (681,692) and Conquest (about 1 million). Options: change the upper bound to 1 million; keep 1.2 million only if a named table is supplied; or say “archival tallies record 681,692, and Conquest estimated about 1 million.”
-2. Human cost, Cambodia “about a quarter of the population.” Tried Heuveline 2015, which gives 21 percent at the median, and older summaries that say nearly a quarter. Options: keep “about a quarter” and cite the older summaries; or change the share to Heuveline’s 21 percent.
-3. Timeline, Afghanistan “~1–2 million Afghans.” Tried Sliwinski 1989 (1 to 1.5 million by the end of 1987) and later summaries that run higher. Options: use Sliwinski’s 1 to 1.5 million; or keep 1–2 million and name a source that uses that band.
-4. Human cost, Nazi deaths “commonly 17–25 million.” Tried the USHMM victim article, which gives group tables and not this band. Options: cite USHMM’s group figures; or keep the band and name a compilation that publishes 17–25 million.
-5. Human cost, World War II “~70–85 million.” Tried USHMM, which gives about 55 million. Options: use the USHMM figure; or keep 70–85 million and name the demographic compilation.
-6. Human cost, Solzhenitsyn “The camps were a whole separate world… where the laws of normal life did not apply.” Tried the English text of *The Gulag Archipelago*. Options: replace it with a verified sentence from the book; or keep it and mark it as a paraphrase if a printed page is later found.
-7. Human cost, North Korean defector sentence, “We were like animals… eating rats and insects.” Tried the UN Commission of Inquiry detailed findings. The themes appear in separate testimonies. Options: quote Kim Song-ju and Kim Young-soon separately, with paragraph citations; or keep the composite and label it as a summary of several testimonies.
-8. CodePink “about $1.4 million,” already removed from the page. Tried to match a named filing in the previous pass and did not reopen a filing here. Options: leave it off; or restore it only with a Form 990 year and line.
-9. CPUSA “about 11,000 members” and PSL “277,000 followers,” already removed. Options: leave them off; or restore a dated count from the organization or the platform.
+1. Great Purge: both published figures are now shown.
+2. Cambodia: 21 percent, cited to Heuveline 2015.
+3. Afghanistan: Sliwinski’s 1 to 1.5 million by the end of 1987, and about 15,000 Soviet deaths.
+4. Nazi deaths: USHMM figures by victim group.
+5. World War II 70–85 million: left unchanged. No named demographic source that publishes that range was verified.
+6. Solzhenitsyn: replaced with the Preface passage, Volume I, pp. ix–x.
+7. North Korea: replaced with Kim Song-ju, para. 704, and Kim Young-soon, para. 770.
+8. CodePink: restored as Form 990 revenue, fiscal year ending 31 March 2025, Part I, line 12, $1,789,935. The old “about $1.4 million” was not the filed figure.
+9. CPUSA “about 11,000” and PSL “277,000”: left off. Sims’s 9 February 2026 statement does not say 11,000. Instagram did not return a follower count.
+
+## Still unsourced
+
+- Human cost, World War II “~70–85 million.” Left unchanged because no named demographic source that publishes that range was verified.
 
 ## What this pass did not change
 
