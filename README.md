@@ -15,38 +15,23 @@ Then open http://localhost:8080
 - timeline.html — Historical timeline
 - regimes.html — Major communist states
 - human-cost.html — Death tolls and suffering
-- atrocities.html — Cheka / Bolshevik methods (Grok-confirmed historical accounts)
+- atrocities.html — Cheka / Bolshevik methods from named historical compilations
+- promise.html — The promise and the result
+- questions.html — Questions people ask
+- today.html — Current organizations, labeled separately from the historical record
 - why-it-fails.html — Structural reasons for failure
 - modern-risks.html — Risks to Western civilization today
 - current-groups.html — Current organizations and movements
 - sources.html — Bibliography and references
 
 ## Design
-Dark, serious, highly readable theme. Tailwind via CDN. Fully static.
+Documentary layout with a light paper background, serif headlines, and source links beside figures. Fully static. Tailwind CDN is no longer required.
 
 ## After Completion
 A separate video usage guide lives in `internal/` (not committed or deployed) with instructions on using the site for video production.
 
-## Recent Redesign (2026)
-The site received a modern audience attention-focused refresh:
-- Cinematic homepage hero with stronger hooks
-- "In 30 Seconds" stark facts with animated counters + share
-- Prominent placement of custom infographics (DSA org chart)
-- Key Takeaways cards on modern pages + "Today's Parallels"
-- Scroll reveals, count-up animations, improved micro-interactions
-- Global search in nav + interactive elements on funding
-- Timeline era filters
-- Modern Lens / Compare to Today callouts across pages
-- Random stark fact button + quote shares
-- Refined typography, spacing, and mobile-friendly nav
-- Global search modal with smart suggestions
-- Scrolly reveals, TOCs on long pages, era filters on timeline
-- More "Modern Lens" callouts and interactive elements
-- Floating back-to-top, random fact generator, enhanced quote sharing
-- Visual Journey filters by historical/modern
-- **New: Dismissible "What's New" banner** on homepage (remembers via localStorage)
-
-The full redesign analysis lives in `internal/` (not committed or deployed).
+## Current presentation
+The homepage is a short documentary: a licensed 1989 Berlin photograph, one sourced human story, and three figures with citation links. Promise-and-result, Questions, and Today pages sit beside the existing historical archive. Counter values are written into the HTML; animation is optional.
 
 ## Disclaimer
 For educational purposes only. All content is attributed to historical sources. See the Sources page.
