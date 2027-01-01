@@ -20,14 +20,18 @@ Counts below are for the claims listed in this inventory, after the corrections 
 | unverifiable | 2 |
 | wrong or misleading (corrected or cut) | 13 |
 
-## Owner decisions still open
+## Owner decisions
 
-1. Great Leap headline. The site now gives the named range, about 30 million (Banister) to at least 45 million (Dikötter), with Yang Jisheng at about 36 million. The owner may prefer one historian’s figure as the headline.
-2. Black Book total. The site now presents 94 million as Courtois’s introduction figure and notes that Werth and Margolin disputed it. The owner may prefer to drop the single total.
-3. Holodomor headline. The site now leads with the 2015 demographic estimate of 3.9 million excess deaths and keeps Conquest’s about 5 million. The owner may prefer a range only.
-4. Mao’s 25 March 1959 sentence. The archive record exists. Historians dispute whether “half” referred to people or to industrial projects. The site now quotes Zhou Xun’s translation and notes the dispute.
-5. Living people on Current Groups. Mamdani’s 2020 posts are linked, but X refused an automated re-read. The owner should open the two links before merge.
-6. Several older quotations on Human Cost and Atrocities were not rechecked word for word against a printed page in this pass. They are listed under needs sourcing.
+Recorded 1 January 2027.
+
+1. Great Leap headline. Lead with Dikötter’s figure, worded as the source supports: “at least 45 million,” attributed to Frank Dikötter, *Mao’s Great Famine*. Banister’s about 30 million and Yang Jisheng’s about 36 million stay in the citation note and supporting text.
+2. Black Book total. Keep 94 million as the lead total, with the Courtois attribution and the Werth/Margolin dispute note.
+3. Holodomor. Lead with 3.9 million excess deaths, the 2015 demographic estimate, cited, with Conquest’s about 5 million shown beside it.
+4. Mao’s 25 March 1959 sentence. Left as it stands. The owner has not decided. The archive record exists. Historians dispute whether “half” referred to people or to industrial projects. The site quotes Zhou Xun’s translation and notes the dispute.
+
+## Still open
+1. Living people on Current Groups. Mamdani’s 2020 posts are linked, but X refused an automated re-read. The owner should open the two links before merge.
+2. Several older quotations on Human Cost and Atrocities were not rechecked word for word against a printed page in this pass. They are listed under needs sourcing.
 
 ## China poverty and growth
 
@@ -46,10 +50,10 @@ Counts below are for the claims listed in this inventory, after the corrections 
 
 | Claim | Pages | Status | Source | Fix |
 | --- | --- | --- | --- | --- |
-| 94 million deaths | Home, Questions, Human cost, Sources, share card | confirmed as Courtois’s figure; disputed | Courtois, “Introduction,” *The Black Book of Communism* (Harvard, 1999). Werth and Margolin disputed the total and the method. | Now labeled as the introduction’s figure, with the co-author dispute. |
+| 94 million deaths | Home, Questions, Human cost, Sources, share card | confirmed as Courtois’s figure; disputed | Courtois, “Introduction,” *The Black Book of Communism* (Harvard, 1999). Werth and Margolin disputed the total and the method. Owner decision: keep 94 million as the lead total, with that attribution and dispute note. | Labeled as the introduction’s figure, with the co-author dispute. |
 | USSR 20 million; China 65 million | Promise, Human cost, Sources | confirmed as Courtois’s breakdown | Same introduction | Kept, attributed to Courtois. |
-| Great Leap about 30–45 million | Home, Promise, Questions, Human cost, Regimes, Timeline, Sources, share card | wrong or misleading, corrected | Dikötter, *Mao’s Great Famine* (2010): at least 45 million. Yang Jisheng, *Tombstone*: about 36 million. Banister, *China’s Changing Population* (1987): about 30 million. | Stopped attributing 30–45 million to Dikötter alone. |
-| Holodomor 3.9 million excess deaths; Conquest about 5 million | Home, Promise, Human cost, Timeline, Sources, share card | confirmed | Rudnytskyi, Levchuk, Wolowyna, Shevchuk, and Kovbasiuk, *Canadian Studies in Population* (2015): 3.9 million excess deaths. Conquest, *The Harvest of Sorrow* (1986), chapter 16: about 5 million in Ukraine. Vallin and colleagues: about 2.6 million. | Replaced the flat “3–5 million, Conquest” label. |
+| Great Leap at least 45 million | Home, Promise, Questions, Human cost, Regimes, Timeline, Sources, share card | confirmed | Dikötter, *Mao’s Great Famine* (2010): at least 45 million. Owner decision: this is the headline figure. Yang Jisheng, *Tombstone*: about 36 million. Banister, *China’s Changing Population* (1987): about 30 million. Those two estimates stay in the citation note. | Headline now uses Dikötter’s wording. The earlier “30–45 million, Dikötter” attribution was wrong. |
+| Holodomor 3.9 million excess deaths; Conquest about 5 million | Home, Promise, Human cost, Timeline, Sources, share card | confirmed | Rudnytskyi, Levchuk, Wolowyna, Shevchuk, and Kovbasiuk, *Canadian Studies in Population* (2015): 3.9 million excess deaths. Conquest, *The Harvest of Sorrow* (1986), chapter 16: about 5 million in Ukraine. Vallin and colleagues: about 2.6 million. Owner decision: lead with 3.9 million, cited, with Conquest’s about 5 million beside it. | Replaced the flat “3–5 million, Conquest” label. |
 | Holodomor survivor sentence | Home, Human cost | wrong or misleading, corrected | The earlier composite sentence was not found as one survivor’s words. Anna P., U.S. Commission on the Ukraine Famine, Philadelphia, 5 June 1987, *The Ukrainian Weekly*, 28 June 1987: “They even took the seed for the next crop. They took everything: all the grain, all the livestock.” | Replaced the composite quote. |
 | Gulag: about 18 million passed through, 1929–1953 | Promise, Human cost, Sources | confirmed | Applebaum, *Gulag: A History* (2003), introduction and “How Many?” appendix. She presents it as the best available reckoning, not a camp census. | Kept, attributed to Applebaum. |
 | Great Purge executions about 700,000 to 1 million, 1937–38 | Promise, Regimes | needs sourcing | Commonly tied to archival NKVD tallies discussed by Conquest, Getty, and Khlevniuk. The exact table was not reopened in this pass. Timeline still says 700,000–1.2 million. | Left the Promise range. Timeline upper bound still needs a single source. |
@@ -135,4 +139,4 @@ Counts below are for the claims listed in this inventory, after the corrections 
 - Exact page checks for Maddison Table 3.1, the Conference Board 1989 pair, Bank of Korea 2024 tables, and the Heritage 2026 scores.
 - Word-for-word checks of Solzhenitsyn, Melgunov, and several atrocity quotations.
 - A single scholarly total for Civil War deaths, the 1921–22 famine, Cultural Revolution deaths, and Korean War deaths.
-- Whether the owner wants Dikötter’s 45 million, Yang’s 36 million, or the range as the Great Leap headline.
+- Mao’s 25 March 1959 sentence, which the owner has not yet decided.
